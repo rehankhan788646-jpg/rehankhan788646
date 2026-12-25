@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ITACHI WORLD</string>
+    <string name="server_url">https://ais-pre-zb4z2zwor5dg4m6vavw3qw-1030838681567.asia-northeast1.run.app</string>
+    <string name="offline_title">No Internet Connection</string>
+    <string name="offline_message">Please check your mobile data or Wi-Fi and tap Retry to reconnect to ITACHI WORLD live server.</string>
+    <string name="retry">Retry</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "ITACHI WORLD",
+  "description": "A vibrant social gaming and friendship mobile app featuring 8 interactive party games, live voice rooms, real-time messaging, gifts, leaderboards, and customizable profiles.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

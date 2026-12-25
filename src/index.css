@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --color-brand: #0ea5e9;
+  --color-brand-deep: #0284c7;
+  --color-coral: #ff5c77;
+  --color-amber-gold: #f59e0b;
+  --color-mint: #10b981;
+  --color-surface: #f7f9fc;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  background-color: #ffffff;
+  color: #0f172a;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.85);
+  }
+  18% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.05);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(-44px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-76px) scale(0.92);
+  }
+}
+
+.animate-float-up {
+  animation: floatUp 1.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes waveBar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-wave-1 {
+  animation: waveBar 0.7s ease-in-out infinite;
+}
+.animate-wave-2 {
+  animation: waveBar 0.9s ease-in-out 0.15s infinite;
+}
+.animate-wave-3 {
+  animation: waveBar 0.65s ease-in-out 0.3s infinite;
+}
+
+@keyframes softPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-soft-pop {
+  animation: softPop 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom), 8px);
+}
+
+/* Ornate WePlay-inspired crest badge silhouette */
+.crest-badge {
+  position: relative;
+  border-radius: 50% 50% 46% 46% / 44% 44% 56% 56%;
+  box-shadow: 0 8px 18px -6px rgba(15, 23, 42, 0.22);
+}
+
+/* Glossy curved highlight across game banners */
+.banner-gloss::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.34) 0%,
+    rgba(255, 255, 255, 0.08) 42%,
+    rgba(0, 0, 0, 0.06) 100%
+  );
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-up,
+  .animate-wave-1,
+  .animate-wave-2,
+  .animate-wave-3,
+  .animate-soft-pop {
+    animation: none !important;
+  }
+}
